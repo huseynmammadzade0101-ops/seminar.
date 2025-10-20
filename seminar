@@ -1,0 +1,11 @@
+with open("deneme.txt","w") as file:
+    file.write("Ballar:99,100,72,76,92")
+with open("deneme.txt") as file:
+    data=file.read()
+number_str=data.replace("Ballar:","").split(",")
+numbers=[]
+for i in number_str:
+    numbers.append(int(i))
+numbers.sort()
+numbers.reverse()
+print(numbers)
